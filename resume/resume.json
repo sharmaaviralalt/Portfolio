@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Aviral Sharma",
+    "label": "Technical Content Writer | B.Tech in Information Science and Engineering",
+    "email": "08sharma.aviral@gmail.com",
+    "phone": "+91-9901323482",
+    "url": "https://sharmaaviralalt.github.io/Portfolio/",
+    "summary": "B.Tech graduate in Information Science and Engineering and an experienced Technical Content Writer with 10+ years of experience writing Android and software troubleshooting guides, step-by-step how-tos and product articles, including 3 to 4 published daily for 7+ years. Skilled at researching complex software topics and turning them into clear instructions for non-technical readers. Experienced with WordPress, GitHub, Markdown and SEO, with working knowledge of HTML and Python.",
+    "location": {
+      "city": "Lucknow",
+      "region": "Uttar Pradesh",
+      "countryCode": "IN"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "aviral-sharma-seo",
+        "url": "https://linkedin.com/in/aviral-sharma-seo"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Freelance: RootMyGalaxy (Android and tech publication)",
+      "position": "Technical Content Writer",
+      "location": "Remote",
+      "startDate": "2017-01",
+      "endDate": "2024-09",
+      "highlights": [
+        "Published 3-4 technical articles daily for 7+ years, covering Android troubleshooting guides, step-by-step how-to guides, product reviews, gaming guides and breaking tech news",
+        "Researched software and device issues and turned them into clear, accurate instructions that non-technical readers could follow",
+        "Applied on-page SEO (keyword targeting, structure, formatting) to every article to drive organic search traffic",
+        "Managed the full publishing workflow independently on WordPress, from draft to same-day live deployment, meeting every daily deadline"
+      ]
+    },
+    {
+      "name": "Freelance: CedoMedia, FaceAd Media, Back Yard Mike, All Strings, Thick Accent, and other clients",
+      "position": "Technical Content Writer",
+      "location": "Remote",
+      "startDate": "2016-01",
+      "highlights": [
+        "Wrote thousands of articles on technology, music, entertainment, fashion, sports, health and fitness, food, and other niches content for domestic and international clients",
+        "Adapted tone and depth for different audiences, from in-depth tech explainers to general-reader content",
+        "Handled client communication, content briefs, revisions and on-time delivery across several concurrent projects"
+      ]
+    },
+    {
+      "name": "Arzooo (The Electronics)",
+      "position": "Content Writer Intern",
+      "location": "Remote",
+      "startDate": "2020-09",
+      "endDate": "2021-05",
+      "highlights": [
+        "Wrote articles for the company's consumer-electronics website and official magazine",
+        "Followed company SEO writing standards, including keyword research and on-page optimization",
+        "Contacted industry sources directly to secure exclusive official quotes, adding credibility to coverage"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "School of Engineering and Technology, Jain University",
+      "studyType": "B.Tech",
+      "area": "Information Science and Engineering",
+      "startDate": "2015",
+      "endDate": "2019"
+    },
+    {
+      "institution": "The Jain International School",
+      "studyType": "Higher Secondary School Certificate",
+      "area": "CBSE",
+      "startDate": "2013",
+      "endDate": "2015"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Technical Writing",
+      "keywords": [
+        "Troubleshooting guides",
+        "How-to and step-by-step documentation",
+        "Product reviews",
+        "Technical research",
+        "Editing and proofreading"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "MS Word",
+        "MS Excel",
+        "WordPress",
+        "Notion",
+        "Power BI (in progress)",
+        "Claude",
+        "ChatGPT",
+        "GitHub",
+        "Jira",
+        "Markdown"
+      ]
+    },
+    {
+      "name": "Languages (in progress)",
+      "keywords": [
+        "SQL",
+        "Python",
+        "HTML"
+      ]
+    },
+    {
+      "name": "SEO",
+      "keywords": [
+        "Keyword research",
+        "On-page optimization",
+        "Content structuring for search"
+      ]
+    },
+    {
+      "name": "Professional strengths",
+      "keywords": [
+        "Researching unfamiliar topics quickly",
+        "Meeting daily deadlines",
+        "Working independently with remote clients"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Notion Template Creator (Personal Project)",
+      "url": "https://app.notion.com/@aviralfreelance",
+      "description": "Designed and published Notion templates for students and productivity users on the Notion marketplace",
+      "highlights": [
+        "Reached 6,800+ views and 4,300+ downloads in 8 months through organic reach alone, with no paid promotion"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Python Essentials 1",
+      "issuer": "Cisco Networking Academy"
+    },
+    {
+      "name": "Introduction to Microsoft Excel",
+      "issuer": "Microsoft"
+    },
+    {
+      "name": "Power BI for Beginners"
+    },
+    {
+      "name": "Learn Intro to SQL",
+      "issuer": "Kaggle"
+    },
+    {
+      "name": "AI for Data Analysis",
+      "issuer": "Google"
+    }
+  ]
+}
